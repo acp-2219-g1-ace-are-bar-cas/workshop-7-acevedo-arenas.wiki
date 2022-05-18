@@ -84,7 +84,7 @@ void loop()
 ```
 
 ## Testing & Video
-Link: [https://www.youtube.com/watch?v=bQWh_CA7NYo&feature=youtu.be](https://www.youtube.com/watch?v=bQWh_CA7NYo&feature=youtu.be)
+Link: [https://www.youtube.com/watch?v=bQWh_CA7NYo](https://www.youtube.com/watch?v=bQWh_CA7NYo)
 
 Members:
 - Jose Acevedo

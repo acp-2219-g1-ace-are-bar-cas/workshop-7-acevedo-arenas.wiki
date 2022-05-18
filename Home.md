@@ -86,6 +86,6 @@ void loop()
 ## Testing & Video
 Link: [https://www.youtube.com/watch?v=bQWh_CA7NYo](https://www.youtube.com/watch?v=bQWh_CA7NYo)
 
-Members:
+## Members:
 - Jose Acevedo
 - Cristian Arenas
